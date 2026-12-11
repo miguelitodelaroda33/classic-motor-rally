@@ -11,7 +11,7 @@
     "piloto": "Carlos Mendoza",
     "copiloto": "Elena Rivas",
     "destacado": true,
-    "imagen": "img/jaguar-etype.jpg",
+    "imagen": "img/jaguar-e-type.jpg",
     "descripcionCorta": "Coupé británico en acabado British Racing Green con interior en cuero Connolly.",
     "historial": "Unidad importada originalmente a Madrid en 1964. Restauración integral respetando especificaciones de fábrica y tres participaciones previas en pruebas de regularidad FEVA."
   },
@@ -43,7 +43,7 @@
     "piloto": "Marco Bellini",
     "copiloto": "Lucía Gómez",
     "destacado": true,
-    "imagen": "img/alfa-giulia.jpg",
+    "imagen": "img/alfa-romeo-giulia.jpg",
     "descripcionCorta": "Diseño Bertone 'Scalino' en rojo Alfa con mecánica bialbero de aluminio.",
     "historial": "Vehículo matriculado en Milán y trasladado a España en 1998. Equipa cronómetros mecánicos Halda Twinmaster originales de época."
   },
@@ -59,7 +59,7 @@
     "piloto": "Alejandro Valls",
     "copiloto": "Isabel Serrano",
     "destacado": false,
-    "imagen": "img/aston-db4.jpg",
+    "imagen": "img/aston-martin-db4.jpg",
     "descripcionCorta": "Carrocería Superleggera fabricada a mano sobre chasis tubular de acero.",
     "historial": "Pieza de colección con certificado Heritage Trust. Ha recorrido más de 15.000 km en rutas de gran turismo europeo sin incidencias mecánicas."
   },
@@ -75,7 +75,7 @@
     "piloto": "Diego Morales",
     "copiloto": "Paula Ortiz",
     "destacado": false,
-    "imagen": "img/mini-cooper.jpg",
+    "imagen": "img/mini-cooper-s.jpg",
     "descripcionCorta": "Agilidad legendaria en tramos virados con suspensión Hydrolastic.",
     "historial": "Preparación histórica de época inspirada en los vencedores de Montecarlo. Ideal para mantener medias exactas en puertos de montaña."
   },
@@ -91,7 +91,7 @@
     "piloto": "Antonio Ruiz",
     "copiloto": "Carmen Delgado",
     "destacado": false,
-    "imagen": "img/seat-1430.jpg",
+    "imagen": "img/seat-1430-fu.jpg",
     "descripcionCorta": "Icono nacional de los rallyes españoles de los años setenta.",
     "historial": "Unidad completamente original de un único propietario anterior hasta 2019. Mantiene tapicería de terciopelo y llantas Rostyle de fábrica."
   },
@@ -107,7 +107,7 @@
     "piloto": "Fernando Castaño",
     "copiloto": "Beatriz León",
     "destacado": false,
-    "imagen": "img/mercedes-pagoda.jpg",
+    "imagen": "img/mercedes-280-sl.jpg",
     "descripcionCorta": "Elegante descapotable con techo rígido cóncavo diseñado por Paul Bracq.",
     "historial": "Entrega original en Ginebra. Conserva libro de revisiones sellado y equipo de radio Becker Grand Prix funcional."
   },
@@ -123,7 +123,7 @@
     "piloto": "Miguel Ángel Roda",
     "copiloto": "Laura Jiménez",
     "destacado": false,
-    "imagen": "img/bmw-2002.jpg",
+    "imagen": "img/bmw-2002-tii.jpg",
     "descripcionCorta": "Berlina deportiva de dos puertas con dorsal homenaje #33.",
     "historial": "Preparado específicamente para pruebas de regularidad clásica con faros auxiliares Cibie Oscar y terratrip calibrado."
   }
