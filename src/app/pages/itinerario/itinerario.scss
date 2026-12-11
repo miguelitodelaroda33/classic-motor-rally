@@ -131,13 +131,15 @@
   gap: $space-md;
 
   &__frame-wrapper {
-    height: 300px;
+    width: 100%;
+    aspect-ratio: 16 / 9;
     border: 1px solid $color-chrome-dark;
     border-radius: $radius-sm;
     overflow: hidden;
   }
 
   &__frame {
+    display: block;
     width: 100%;
     height: 100%;
     border: 0;
